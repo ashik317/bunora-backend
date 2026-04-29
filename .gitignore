@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+
+# Django
+*.log
+db.sqlite3
+local_settings.py
+media/
+staticfiles/
+
+
+# Environment variables
+.env
+.env.*
+
+
+# IDEs (PyCharm + VS Code)
+.idea/
+*.iml
+
+.vscode/
+# Optional (if you want shared settings)
+# .vscode/*
+# !.vscode/settings.json
+# !.vscode/extensions.json
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+
+# Docker
+*.pid
+*.sock
+docker-compose.override.yml
+
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+
+# Testing / Coverage
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Misc
+*.bak
+*.tmp
